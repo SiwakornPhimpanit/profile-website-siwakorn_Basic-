@@ -74,3 +74,17 @@ h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; }
 }
 
 @media (prefers-reduced-motion: reduce) { .detail-item { transition: none; } }
+.profile-details {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #f2f5ff;
+}
+
+.profile-details h2 {
+    color: #1d4ed8;
+}
+
+.profile-details p {
+    margin: 10px 0;
+}
