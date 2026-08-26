@@ -21,11 +21,11 @@ Repository นี้จัดทำขึ้นเพื่อแสดงหน
 ## โครงสร้างไฟล์
 
 ```text
-.
 ├── index.html
 ├── index.css
 ├── main.js
 └── README.md
+└── Git Hub
 ```
 
 
